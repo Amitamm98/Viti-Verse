@@ -1,4 +1,4 @@
-import React from 'react';
+
 import modelHero from '../../../../assets/images/gymwear/A13usaonutL._CLa_2140,2000_71sO4NagCvL.png_0,0,2140,2000+0.0,0.0,2140.0,2000.0_AC_UX522_.jpeg'
 
 const WomenGymHero = () => {

@@ -210,7 +210,7 @@ const Navbar = () => {
                     <li
                       key={i}
                       className="cursor-pointer transition hover:underline"
-                    >
+                    >          
                       {link}
                     </li>
                   ))}

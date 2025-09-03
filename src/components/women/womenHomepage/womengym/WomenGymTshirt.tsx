@@ -1,6 +1,7 @@
-import React from "react";
+
 import { Swiper, SwiperSlide } from "swiper/react";
 import { Autoplay } from "swiper/modules";
+// @ts-ignore
 import "swiper/css";
 
 import model1 from "../../../../assets/images/polo t-shirts/Custom_T-shirt_Banner_1_ (1).jpg";

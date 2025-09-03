@@ -1,4 +1,4 @@
-import React from "react";
+
  {/* All comments only for developer to understand where need to changes, so dont change and remove the comment section,thankyou  */}
 const AboutHeroSection = () => {
   return (

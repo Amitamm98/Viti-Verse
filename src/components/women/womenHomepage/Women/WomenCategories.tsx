@@ -1,5 +1,4 @@
-// src/components/MenCategorySection.jsx
-import React from 'react';
+
 import tshirtImg from '../../../../assets/images/envato-labs-ai-8993f1ea-45a9-4e61-a299-d501d318bcbd.jpg';
 import shirtsImg from '../../../../assets/images/envato-labs-ai-1ef819f5-80f2-4a74-8b31-09606466e9f9.jpg';
 import bottomsImg from '../../../../assets/images/envato-labs-ai-e33d1815-cf3c-4f73-b63a-a78dda76806c.jpg';

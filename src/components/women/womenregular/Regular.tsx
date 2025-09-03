@@ -1,4 +1,4 @@
-import React from 'react'
+
 import RegularHero from './RegularHero'
 import RegularSizeTshirtCart from './RegularSizeTshirtCart'
 

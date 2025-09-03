@@ -1,7 +1,6 @@
 import { motion, useScroll, useTransform } from "framer-motion";
 import { useRef } from "react";
 import { Link } from "react-router-dom";
-
 import bonkersHero from "../../assets/images/mansgroup.jpg";
 import manbottom from "../../assets/images/normal tshits.jpg";
 import manshirt from "../../assets/images/oversized.jpg";

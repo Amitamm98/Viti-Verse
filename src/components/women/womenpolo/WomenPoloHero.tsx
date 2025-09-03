@@ -1,4 +1,4 @@
-import React from 'react';
+
 import modelHero from '../../../assets/images/polo t-shirts/polodp.avif'
 
 const WomenPoloHero = () => {

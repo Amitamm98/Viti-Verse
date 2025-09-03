@@ -1,4 +1,5 @@
 import Marquee from "react-fast-marquee";
+// @ts-ignore
 import "swiper/css";
 import { Autoplay } from "swiper/modules";
 import { Swiper, SwiperSlide } from "swiper/react";
